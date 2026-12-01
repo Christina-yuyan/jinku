@@ -1,5 +1,5 @@
-/* 账本 · 离线缓存 */
-const CACHE = 'yuyan-book-v1';
+/* 欲言的金库 · 离线缓存 */
+const CACHE = 'yuyan-jinku-v2';
 const ASSETS = [
   './',
   './index.html',

@@ -1,6 +1,6 @@
 {
-  "name": "账本 · 资产与日常",
-  "short_name": "账本",
+  "name": "欲言的金库",
+  "short_name": "金库",
   "description": "多渠道资产账户 + 收支记账 + 每月预算，数据只存在本机。",
   "start_url": "./index.html",
   "scope": "./",

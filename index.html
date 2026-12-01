@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
-<title>账本 · 资产与日常</title>
+<title>欲言的金库 · 资产与日常</title>
 <meta name="theme-color" content="#F6F3EE">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="账本">
+<meta name="apple-mobile-web-app-title" content="欲言的金库">
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icons/icon-192.png">
 <link rel="apple-touch-icon" href="./icons/icon-192.png">
@@ -260,7 +260,7 @@ b,strong{font-weight:600}
   <!-- 我的 -->
   <section class="view" id="view-me">
     <div class="me-head">
-      <div class="t">账本设置</div>
+      <div class="t">金库设置</div>
       <div class="s" id="meSub">数据只保存在这台设备上</div>
     </div>
     <div class="group" id="meBudget"></div>
@@ -273,7 +273,7 @@ b,strong{font-weight:600}
       <div class="row" data-action="import"><span class="ic">↥</span><span class="g">导入备份</span><span class="arrow">›</span></div>
       <div class="row danger" data-action="clear"><span class="ic">✦</span><span class="g">清空所有数据</span></div>
     </div>
-    <div class="tip" style="text-align:center;margin-top:18px">账本 · 资产与日常记账<br>数据存于本机浏览器，清理浏览器数据会一并清除，建议定期导出备份</div>
+    <div class="tip" style="text-align:center;margin-top:18px">欲言的金库 · 资产与日常记账<br>数据存于本机浏览器，清理浏览器数据会一并清除，建议定期导出备份</div>
   </section>
 
   <!-- 底部导航 -->
@@ -923,7 +923,7 @@ function exportData(){
   const blob = new Blob([JSON.stringify(db, null, 2)], { type: 'application/json' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = '账本备份_' + todayStr() + '.json';
+  a.download = '金库备份_' + todayStr() + '.json';
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   toast('备份已导出');
